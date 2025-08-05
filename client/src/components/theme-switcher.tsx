@@ -31,6 +31,11 @@ const themes = [
     title: 'Animated Fade',
     gradient: 'linear-gradient(135deg, #0f2027, #2c5364)'
   },
+  { 
+    name: 'neon', 
+    title: 'Neon',
+    gradient: 'linear-gradient(135deg, #0d0d0d, #8b00ff)'
+  },
 ] as const;
 
 export function ThemeSwitcher() {

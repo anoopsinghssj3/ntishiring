@@ -20,12 +20,12 @@ export function Navigation() {
           TechRewa
         </div>
         
-        <div className="hidden md:flex space-x-8">
-          <button onClick={() => scrollToSection('home')} className="hover:text-blue-500 transition-colors duration-300">Home</button>
-          <button onClick={() => scrollToSection('services')} className="hover:text-blue-500 transition-colors duration-300">Services</button>
-          <button onClick={() => scrollToSection('portfolio')} className="hover:text-blue-500 transition-colors duration-300">Portfolio</button>
-          <button onClick={() => scrollToSection('about')} className="hover:text-blue-500 transition-colors duration-300">About</button>
-          <button onClick={() => scrollToSection('contact')} className="hover:text-blue-500 transition-colors duration-300">Contact</button>
+        <div className="hidden md:flex space-x-4">
+          <button onClick={() => scrollToSection('home')} className="px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">Home</button>
+          <button onClick={() => scrollToSection('services')} className="px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">Services</button>
+          <button onClick={() => scrollToSection('portfolio')} className="px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">Portfolio</button>
+          <button onClick={() => scrollToSection('about')} className="px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">About</button>
+          <button onClick={() => scrollToSection('contact')} className="px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">Contact</button>
         </div>
         
         <button 
@@ -41,11 +41,11 @@ export function Navigation() {
         mobileMenuOpen ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0'
       }`}>
         <div className="container mx-auto py-4 px-6 space-y-4">
-          <button onClick={() => scrollToSection('home')} className="block w-full text-left hover:text-blue-500 transition-colors duration-300">Home</button>
-          <button onClick={() => scrollToSection('services')} className="block w-full text-left hover:text-blue-500 transition-colors duration-300">Services</button>
-          <button onClick={() => scrollToSection('portfolio')} className="block w-full text-left hover:text-blue-500 transition-colors duration-300">Portfolio</button>
-          <button onClick={() => scrollToSection('about')} className="block w-full text-left hover:text-blue-500 transition-colors duration-300">About</button>
-          <button onClick={() => scrollToSection('contact')} className="block w-full text-left hover:text-blue-500 transition-colors duration-300">Contact</button>
+          <button onClick={() => scrollToSection('home')} className="block w-full text-left px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">Home</button>
+          <button onClick={() => scrollToSection('services')} className="block w-full text-left px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">Services</button>
+          <button onClick={() => scrollToSection('portfolio')} className="block w-full text-left px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">Portfolio</button>
+          <button onClick={() => scrollToSection('about')} className="block w-full text-left px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">About</button>
+          <button onClick={() => scrollToSection('contact')} className="block w-full text-left px-4 py-2 rounded-full hover:bg-blue-500 hover:text-white transition-all duration-300">Contact</button>
         </div>
       </div>
     </nav>

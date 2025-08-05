@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 
-type Theme = 'classic-light' | 'classic-dark' | 'classic-blue' | 'anim-glow' | 'anim-slide' | 'anim-fade';
+type Theme = 'classic-light' | 'classic-dark' | 'classic-blue' | 'anim-glow' | 'anim-slide' | 'anim-fade' | 'neon';
 
 export function useTheme() {
   const [theme, setTheme] = useState<Theme>('classic-light');
@@ -15,7 +15,7 @@ export function useTheme() {
   useEffect(() => {
     const body = document.body;
     // Remove all theme classes
-    body.className = body.className.replace(/classic-\w+|anim-\w+/g, '');
+    body.className = body.className.replace(/classic-\w+|anim-\w+|neon/g, '');
     // Add new theme class
     body.classList.add(theme, 'transition-all', 'duration-300');
     localStorage.setItem('selectedTheme', theme);

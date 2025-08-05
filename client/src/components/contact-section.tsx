@@ -16,11 +16,26 @@ export function ContactSection() {
   const { toast } = useToast();
 
   const onSubmit = (data: ContactForm) => {
-    // Here you would typically send the data to your backend
     console.log('Contact form submitted:', data);
+    
+    // Create WhatsApp message
+    const whatsappMessage = `*New Contact Form Submission*%0A%0A*Name:* ${data.name}%0A*Email:* ${data.email}%0A*Phone:* ${data.phone || 'Not provided'}%0A*Service:* ${data.service || 'Not specified'}%0A*Message:* ${data.message}`;
+    const whatsappUrl = `https://wa.me/919876543210?text=${whatsappMessage}`;
+    
+    // Create email content
+    const emailSubject = `New Contact Form Submission from ${data.name}`;
+    const emailBody = `Name: ${data.name}%0AEmail: ${data.email}%0APhone: ${data.phone || 'Not provided'}%0AService: ${data.service || 'Not specified'}%0AMessage: ${data.message}`;
+    const emailUrl = `mailto:info@techrewa.com?subject=${emailSubject}&body=${emailBody}`;
+    
+    // Open both WhatsApp and email
+    window.open(whatsappUrl, '_blank');
+    setTimeout(() => {
+      window.open(emailUrl, '_blank');
+    }, 1000);
+    
     toast({
       title: "Message Sent!",
-      description: "Thank you for your message! We will get back to you soon.",
+      description: "Your message has been sent via WhatsApp and Email. We will get back to you soon.",
     });
     reset();
   };
@@ -131,9 +146,7 @@ export function ContactSection() {
                   <div>
                     <h4 className="text-lg font-semibold mb-1">Office Address</h4>
                     <p className="text-white/80">
-                      TechRewa Solutions Pvt. Ltd.<br />
-                      123 Tech Park, Civil Lines<br />
-                      Rewa, Madhya Pradesh 486001
+                      Rewa, Madhya Pradesh, India
                     </p>
                   </div>
                 </div>
@@ -143,10 +156,9 @@ export function ContactSection() {
                     <Phone className="text-xl" />
                   </div>
                   <div>
-                    <h4 className="text-lg font-semibold mb-1">Phone Number</h4>
+                    <h4 className="text-lg font-semibold mb-1">Call Us</h4>
                     <p className="text-white/80">
-                      +91 98765 43210<br />
-                      +91 87654 32109
+                      +91 XXXXX XXXXX
                     </p>
                   </div>
                 </div>
@@ -156,10 +168,9 @@ export function ContactSection() {
                     <Mail className="text-xl" />
                   </div>
                   <div>
-                    <h4 className="text-lg font-semibold mb-1">Email Address</h4>
+                    <h4 className="text-lg font-semibold mb-1">Email Us</h4>
                     <p className="text-white/80">
-                      info@techrewa.com<br />
-                      support@techrewa.com
+                      info@techrewa.com
                     </p>
                   </div>
                 </div>
@@ -171,8 +182,7 @@ export function ContactSection() {
                   <div>
                     <h4 className="text-lg font-semibold mb-1">Business Hours</h4>
                     <p className="text-white/80">
-                      Monday - Saturday<br />
-                      9:00 AM - 6:00 PM
+                      Mon - Sat: 9:00 AM - 6:00 PM
                     </p>
                   </div>
                 </div>
